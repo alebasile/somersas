@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SO.MER. SAS — Infissi e Serramenti | Stalettì (CZ)</title>
+  <meta name="description" content="SO.MER. SAS di Gregorio e Stefano Mercurio. Infissi e serramenti in alluminio a Stalettì, Catanzaro, Calabria. Qualità artigianale dal cuore della Calabria.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+/* === RESET & BASE === */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:       #1a1814;
+  --ink-soft:  #4a4640;
+  --ink-muted: #8a857e;
+  --cream:     #f8f5f0;
+  --warm:      #ede8e0;
+  --gold:      #b8963e;
+  --gold-lt:   #d4b068;
+  --white:     #ffffff;
+  --ff-display: 'Cormorant Garamond', Georgia, serif;
+  --ff-body:    'Barlow', sans-serif;
+  --ease:      cubic-bezier(0.4, 0, 0.2, 1);
+  --nav-h:     68px;
+  --section-pad: 96px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--ff-body);
+  color: var(--ink);
+  background: var(--white);
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a   { text-decoration: none; color: inherit; }
+
+h1, h2, h3 {
+  font-family: var(--ff-display);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+h1 { font-size: clamp(2.4rem, 5vw, 5rem); }
+h2 { font-size: clamp(1.8rem, 3.5vw, 3.2rem); }
+h3 { font-size: clamp(1.1rem, 2vw, 1.4rem); font-weight: 600; }
+em { font-style: italic; color: var(--gold); }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 40px);
+}
+
+/* =====================================================
+   NAVBAR — fissa, sempre scura
+   ===================================================== */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  padding: 0 clamp(16px, 3vw, 40px);
+  background: var(--ink);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+.nav-inner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.nav-logo-img {
+  display: block;
+  height: calc(var(--nav-h) - 28px);
+  width: auto;
+  max-width: 160px;
+  object-fit: contain;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 3vw, 40px);
+}
+.nav-links a {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.75);
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-cta {
+  padding: 7px 18px !important;
+  border: 1px solid var(--gold) !important;
+  border-radius: 2px !important;
+  color: var(--gold) !important;
+}
+.nav-cta:hover {
+  background: var(--gold) !important;
+  color: var(--white) !important;
+}
+/* Hamburger — visibile solo su mobile */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--white);
+  border-radius: 1px;
+  transition: transform 0.3s ease, opacity 0.2s ease;
+  transform-origin: center;
+}
+.nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* =====================================================
+   BUTTONS
+   ===================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 28px;
+  font-family: var(--ff-body);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.25s var(--ease);
+  border: none;
+  white-space: nowrap;
+}
+.btn-primary { background: var(--gold); color: var(--white); }
+.btn-primary:hover { background: var(--gold-lt); transform: translateY(-1px); }
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.6);
+}
+.btn-outline:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+.btn-full { width: 100%; }
+
+/* =====================================================
+   HERO
+   ===================================================== */
+.hero {
+  position: relative;
+  min-height: 100svh;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+@media (max-width: 768px) {
+  .hero { min-height: 85svh; min-height: 85vh; }
+}
+@media (max-width: 480px) {
+  .hero { min-height: 80svh; min-height: 80vh; }
+}
+.hero-bg { position: absolute; inset: 0; background: #2a2520; }
+.hero-img { position: absolute; inset: 0; opacity: 0.55; object-position: center; }
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(105deg, rgba(20,16,12,0.88) 0%, rgba(20,16,12,0.45) 55%, transparent 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: calc(var(--nav-h) + 48px) clamp(20px, 4vw, 40px) 80px;
+  animation: fadeUp 0.9s var(--ease) both;
+}
+.hero-label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hero-label::before {
+  content: '';
+  display: inline-block;
+  width: 28px; height: 1px;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+.hero-title { color: var(--white); margin-bottom: 22px; max-width: 640px; }
+.hero-desc {
+  color: rgba(255,255,255,0.7);
+  font-size: clamp(0.9rem, 1.5vw, 1.05rem);
+  font-weight: 300;
+  max-width: 520px;
+  margin-bottom: 40px;
+  line-height: 1.8;
+}
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.hero-badge {
+  position: absolute;
+  right: clamp(24px, 5vw, 80px);
+  bottom: clamp(60px, 8vw, 80px);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 1px solid rgba(184,150,62,0.5);
+  padding: 18px 24px;
+  border-radius: 2px;
+  animation: fadeUp 1.1s 0.3s var(--ease) both;
+}
+.badge-num {
+  font-family: var(--ff-display);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1;
+}
+.badge-txt {
+  font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: rgba(255,255,255,0.65);
+  margin-top: 6px; line-height: 1.5;
+}
+.hero-scroll {
+  position: absolute; bottom: 32px; left: 50%;
+  transform: translateX(-50%); z-index: 2;
+}
+.scroll-line {
+  display: block; width: 1px; height: 44px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0.6), transparent);
+  animation: scrollPulse 1.8s ease-in-out infinite;
+}
+
+/* =====================================================
+   SEZIONI COMUNI
+   ===================================================== */
+.section { padding: var(--section-pad) 0; }
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.66rem; font-weight: 600;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 14px;
+  padding-left: 26px; position: relative;
+}
+.section-tag::before {
+  content: '';
+  position: absolute; left: 0; top: 50%;
+  transform: translateY(-50%);
+  width: 16px; height: 1px; background: var(--gold);
+}
+.section-header { text-align: center; margin-bottom: 56px; }
+.section-header .section-tag { padding-left: 0; }
+.section-header .section-tag::before { display: none; }
+.section-intro {
+  max-width: 560px; margin: 14px auto 0;
+  color: var(--ink-soft); font-size: 0.97rem; font-weight: 300;
+}
+
+/* =====================================================
+   CHI SIAMO
+   ===================================================== */
+.chi-siamo { background: var(--cream); }
+
+.section-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 80px);
+  align-items: center;
+}
+.section-grid.reverse { direction: rtl; }
+.section-grid.reverse > * { direction: ltr; }
+
+.section-visual { position: relative; }
+.img-frame {
+  position: relative;
+  height: clamp(300px, 40vw, 500px);
+  border-radius: 2px; overflow: hidden; background: var(--warm);
+}
+.img-frame.img-placeholder {
+  display: flex; align-items: center; justify-content: center;
+}
+.img-frame.img-placeholder::after {
+  content: 'Foto azienda'; position: absolute;
+  color: var(--ink-muted); font-size: 0.8rem; letter-spacing: 0.1em;
+}
+.img-caption {
+  position: absolute; bottom: 16px; left: 16px;
+  font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: rgba(255,255,255,0.85);
+  background: rgba(0,0,0,0.4); padding: 6px 14px; border-radius: 2px;
+}
+.stat-card {
+  position: absolute; bottom: -24px; right: -24px;
+  background: var(--gold); padding: 20px 24px;
+  display: flex; align-items: center; gap: 12px;
+  border-radius: 2px; box-shadow: 0 12px 40px rgba(184,150,62,0.3);
+}
+.stat-n { font-family: var(--ff-display); font-size: 2.6rem; font-weight: 600; color: var(--white); line-height: 1; }
+.stat-l { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.85); line-height: 1.5; }
+
+.section-text h2 { margin-bottom: 24px; }
+.section-text p { color: var(--ink-soft); margin-bottom: 16px; font-size: 0.95rem; font-weight: 300; line-height: 1.8; text-align: justify; hyphens: auto; }
+.values-row { display: flex; gap: 24px; margin-top: 32px; flex-wrap: wrap; }
+.value-item {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.78rem; font-weight: 500; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--ink-soft);
+}
+.value-icon { color: var(--gold); font-size: 0.65rem; }
+
+/* =====================================================
+   SERVIZI
+   ===================================================== */
+.servizi { background: var(--white); }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.service-card {
+  border: 1px solid #e8e4de; border-radius: 4px;
+  overflow: hidden; transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+.service-card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.08); }
+
+.service-img-wrap {
+  position: relative; height: 180px;
+  background: var(--warm); overflow: hidden;
+}
+.service-img-wrap.img-ph img { display: none; }
+.service-img-placeholder {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center; color: var(--ink-muted);
+}
+.service-img-placeholder svg { width: 44px; height: 44px; opacity: 0.4; }
+.service-img-wrap img { transition: transform 0.5s var(--ease); }
+.service-card:hover .service-img-wrap img { transform: scale(1.05); }
+
+.service-body { padding: 22px; }
+.service-body h3 { margin-bottom: 8px; }
+.service-body p { font-size: 0.87rem; color: var(--ink-soft); line-height: 1.7; font-weight: 300; text-align: justify; hyphens: auto; }
+
+.service-card--cta { background: var(--ink); border-color: var(--ink); }
+.cta-card-inner { padding: 36px 28px; height: 100%; display: flex; flex-direction: column; gap: 14px; }
+.cta-card-label { font-size: 0.66rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+.service-card--cta h3 { font-size: clamp(1.3rem, 2.5vw, 1.6rem); color: var(--white); line-height: 1.2; }
+.service-card--cta p { color: rgba(255,255,255,0.55); font-size: 0.87rem; line-height: 1.7; font-weight: 300; text-align: justify; hyphens: auto; }
+.service-card--cta .btn { margin-top: auto; }
+
+/* =====================================================
+   GALLERIA
+   ===================================================== */
+.galleria { background: var(--cream); }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+.gallery-item:nth-child(1) { grid-column: 1 / 3; }
+.gallery-item:nth-child(4) { grid-column: 2 / 4; }
+
+.gallery-item {
+  position: relative; overflow: hidden; cursor: pointer;
+  aspect-ratio: 4/3; background: var(--warm);
+}
+.gallery-item:nth-child(1),
+.gallery-item:nth-child(4) { aspect-ratio: 16/7; }
+
+.gallery-item img { transition: transform 0.5s var(--ease); }
+.gallery-item:hover img { transform: scale(1.06); }
+.gallery-ph {
+  position: absolute; inset: 0;
+  display: flex; align-items: flex-end; padding: 16px;
+}
+.gallery-ph span {
+  font-size: 0.7rem; font-weight: 500; letter-spacing: 0.08em;
+  text-transform: uppercase; color: rgba(255,255,255,0.9);
+  background: rgba(0,0,0,0.45); padding: 6px 12px;
+  border-radius: 2px; line-height: 1.5;
+}
+.gallery-overlay {
+  position: absolute; inset: 0;
+  background: rgba(184,150,62,0.5);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.3s;
+}
+.gallery-overlay span {
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--white);
+  border: 1px solid rgba(255,255,255,0.7); padding: 10px 22px;
+}
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-item.img-ph img { display: none; }
+.gallery-item.img-ph:nth-child(odd)  { background: #e0d8cc; }
+.gallery-item.img-ph:nth-child(even) { background: #d0c8bc; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed; inset: 0;
+  background: rgba(10,8,6,0.96); z-index: 200;
+  display: none; align-items: center; justify-content: center;
+}
+.lightbox.active { display: flex; }
+.lb-img-wrap {
+  max-width: 90vw; max-height: 85vh;
+  display: flex; flex-direction: column; align-items: center;
+}
+.lb-img-wrap img {
+  width: auto; max-width: 90vw; max-height: 80vh;
+  height: auto; object-fit: contain; border-radius: 2px;
+}
+.lb-caption { color: rgba(255,255,255,0.55); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 14px; }
+.lb-close, .lb-prev, .lb-next {
+  position: fixed; background: none;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: var(--white); cursor: pointer; transition: all 0.2s; border-radius: 2px;
+  font-family: var(--ff-body);
+}
+.lb-close { top: 20px; right: 20px; padding: 10px 14px; font-size: 1rem; }
+.lb-prev  { left: 16px;  top: 50%; transform: translateY(-50%); padding: 16px 18px; font-size: 1.4rem; }
+.lb-next  { right: 16px; top: 50%; transform: translateY(-50%); padding: 16px 18px; font-size: 1.4rem; }
+.lb-close:hover, .lb-prev:hover, .lb-next:hover { background: var(--gold); border-color: var(--gold); }
+
+/* =====================================================
+   CONTATTI
+   ===================================================== */
+.contatti { background: var(--white); }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: clamp(40px, 6vw, 80px);
+  align-items: start;
+}
+.contact-info { display: flex; flex-direction: column; gap: 24px; }
+.contact-item {
+  display: flex; align-items: flex-start; gap: 16px;
+  padding-bottom: 24px; border-bottom: 1px solid #e8e4de;
+}
+.contact-item:last-of-type { border-bottom: none; padding-bottom: 0; }
+.contact-icon {
+  width: 38px; height: 38px; min-width: 38px; background: var(--cream);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; color: var(--gold); border-radius: 2px; margin-top: 2px;
+}
+.contact-item strong {
+  display: block; font-size: 0.68rem; font-weight: 600;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--ink-muted); margin-bottom: 4px;
+}
+.contact-item a { color: var(--ink-soft); font-size: 0.95rem; }
+.contact-item a:hover { color: var(--gold); }
+.contact-item span { color: var(--ink-soft); font-size: 0.92rem; line-height: 1.6; }
+.contact-map { border-radius: 4px; overflow: hidden; margin-top: 4px; }
+
+/* Form */
+.contact-form { display: flex; flex-direction: column; gap: 18px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group label {
+  font-size: 0.68rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted);
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  font-family: var(--ff-body); font-size: 0.93rem; color: var(--ink);
+  background: var(--cream); border: 1px solid #ddd8d0;
+  padding: 12px 14px; border-radius: 2px; outline: none;
+  transition: border-color 0.2s; -webkit-appearance: none; appearance: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: var(--gold); }
+.form-group textarea { resize: vertical; min-height: 110px; }
+.form-success {
+  display: none; color: #2d6a4f; background: #d8f3dc;
+  padding: 14px 20px; border-radius: 2px; font-size: 0.88rem;
+  font-weight: 500; text-align: center;
+}
+.form-success.visible { display: block; }
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+.footer { background: var(--ink); padding: 64px 0 0; }
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: clamp(32px, 5vw, 64px);
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.footer-logo-img {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 14px;
+}
+.footer-brand p { color: rgba(255,255,255,0.4); font-size: 0.87rem; line-height: 1.7; font-weight: 300; }
+.footer-links, .footer-contact { display: flex; flex-direction: column; gap: 10px; }
+.footer-links strong, .footer-contact strong {
+  font-size: 0.66rem; font-weight: 600; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 4px;
+}
+.footer-links a, .footer-contact a, .footer-contact span {
+  font-size: 0.87rem; color: rgba(255,255,255,0.45); line-height: 1.6;
+}
+.footer-links a:hover, .footer-contact a:hover { color: var(--white); }
+.footer-bottom {
+  padding: 20px 0; font-size: 0.73rem;
+  color: rgba(255,255,255,0.22); text-align: center; letter-spacing: 0.06em;
+}
+
+/* =====================================================
+   ANIMAZIONI
+   ===================================================== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.4; }
+  50%       { opacity: 1; }
+}
+.reveal {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+.reveal.visible { opacity: 1; transform: none; }
+
+/* =====================================================
+   RESPONSIVE — TABLET LARGE (max 1100px)
+   ===================================================== */
+@media (max-width: 1100px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .service-card--cta { grid-column: 1 / -1; }
+  .cta-card-inner { flex-direction: row; align-items: center; gap: 32px; }
+  .cta-card-inner .btn { margin-top: 0; flex-shrink: 0; }
+}
+
+/* =====================================================
+   RESPONSIVE — TABLET (max 900px)
+   ===================================================== */
+@media (max-width: 900px) {
+  :root { --section-pad: 72px; }
+
+  /* Galleria: 2 colonne, layout piatto */
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-item:nth-child(1),
+  .gallery-item:nth-child(4) { grid-column: auto; aspect-ratio: 4/3; }
+
+  /* Footer: 2 colonne */
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+
+/* =====================================================
+   RESPONSIVE — MOBILE (max 768px)
+   ===================================================== */
+@media (max-width: 768px) {
+  :root { --section-pad: 60px; }
+
+  /* ---- Navbar: mostra hamburger, nasconde link desktop ---- */
+  .nav-toggle { display: flex; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: var(--nav-h);
+    left: 0;
+    right: 0;
+    background: var(--ink);
+    border-top: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    flex-direction: column;
+    padding: 8px 0 20px;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-links li { width: 100%; }
+  .nav-links a {
+    display: block;
+    padding: 14px 24px;
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.75) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    white-space: normal;
+  }
+  .nav-links li:last-child a { border-bottom: none; }
+  .nav-cta {
+    margin: 12px 24px 0 !important;
+    display: block;
+    text-align: center;
+    padding: 12px 20px !important;
+  }
+
+  /* ---- Hero mobile ---- */
+  .hero-content { padding-top: calc(var(--nav-h) + 32px); padding-bottom: 60px; }
+  .hero-badge {
+    right: 20px;
+    bottom: 24px;
+    padding: 14px 18px;
+  }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .hero-actions .btn { width: 100%; max-width: 300px; }
+
+  /* ---- Chi siamo mobile ---- */
+  .section-grid { grid-template-columns: 1fr; gap: 36px; }
+  .section-grid.reverse { direction: ltr; }
+  .img-frame { height: clamp(240px, 55vw, 360px); }
+  .stat-card { display: none; }
+
+  /* ---- Servizi mobile ---- */
+  .services-grid { grid-template-columns: 1fr; gap: 14px; }
+  .service-card--cta { grid-column: auto; }
+  .cta-card-inner { flex-direction: column; align-items: flex-start; }
+  .cta-card-inner .btn { margin-top: 0; width: 100%; }
+
+  /* ---- Galleria mobile ---- */
+  .gallery-grid { grid-template-columns: 1fr; gap: 4px; }
+  .gallery-item { aspect-ratio: 4/3 !important; grid-column: auto !important; }
+
+  /* ---- Contatti mobile ---- */
+  .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+  .form-row { grid-template-columns: 1fr; gap: 16px; }
+
+  /* ---- Footer mobile ---- */
+  .footer { padding-top: 48px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; padding-bottom: 32px; }
+  .footer-brand { grid-column: auto; }
+}
+
+/* =====================================================
+   RESPONSIVE — SMALL MOBILE (max 480px)
+   ===================================================== */
+@media (max-width: 480px) {
+  :root { --section-pad: 48px; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.7rem; }
+  .btn { padding: 12px 20px; font-size: 0.73rem; }
+  .hero-actions .btn { max-width: 100%; }
+  .hero-badge { display: none; }
+  .gallery-item { aspect-ratio: 3/2 !important; }
+  .lb-prev { left: 8px; }
+  .lb-next { right: 8px; }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <img src="logo.png" alt="SO.MER. Serramenti" class="nav-logo-img">
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#chi-siamo">Chi siamo</a></li>
+        <li><a href="#servizi">Servizi</a></li>
+        <li><a href="#galleria">Galleria</a></li>
+        <li><a href="#contatti" class="nav-cta">Contatti</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="img/hero.jpg" alt="Infissi SO.MER. SAS" class="hero-img" onerror="this.style.display='none'">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-label">Serramenti dal 1978</p>
+      <h1 class="hero-title">Qualità artigianale<br><em>Solidità nel tempo</em></h1>
+      <p class="hero-desc">Dal cuore della Calabria,  realizziamo e installiamo serramenti e infissi su misura con materiali di prima qualità e con la cura e la passione che solo un'azienda di famiglia sa offrire.</p>
+      <div class="hero-actions">
+        <a href="#servizi" class="btn btn-primary">Scopri i servizi</a>
+        <a href="#contatti" class="btn btn-outline">Richiedi preventivo</a>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <span class="badge-num">45+</span>
+      <span class="badge-txt">anni di<br>esperienza</span>
+    </div>
+    <a href="#chi-siamo" class="hero-scroll" aria-label="Scorri">
+      <span class="scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- CHI SIAMO -->
+  <section class="section chi-siamo" id="chi-siamo">
+    <div class="container">
+      <div class="section-grid reverse">
+        <div class="section-visual">
+          <div class="img-frame">
+            <img src="img/chi-siamo.jpg" alt="La famiglia Mercurio" onerror="this.parentElement.classList.add('img-placeholder')">
+            <div class="img-caption">La famiglia Mercurio</div>
+          </div>
+        </div>
+        <div class="section-text">
+          <span class="section-tag">Chi siamo</span>
+          <h2>Una storia di<br><em>famiglia e passione</em></h2>
+          <p>SO.MER nasce a Stalettì, nel 1978, dalla passione dei fratelli Mercurio per il lavoro artigianale. Da allora, generazione dopo generazione, abbiamo portato in ogni cantiere la nostra filosofia: nessun compromesso sulla qualità.</p>
+          <p>Ogni lavoro che esce dal nostro laboratorio porta con sé decenni di esperienza, materiali selezionati e una profonda conoscenza del settore e del territorio.</p>
+          <p>Siamo partner certificati ALsistem per la fornitura e l'installazione di infissi e serramenti in alluminio di alta gamma. L'impegno della famiglia Mercurio è offrire soluzioni su misura, durature e curate, pensate per ogni esigenza.</p>
+          <div class="values-row">
+            <div class="value-item">
+              <div class="value-icon">◈</div>
+              <span>Qualità</span>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">◈</div>
+              <span>Esperienza</span>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">◈</div>
+              <span>Garanzia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIZI -->
+  <section class="section servizi" id="servizi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">I nostri servizi</span>
+        <h2>Cosa realizziamo</h2>
+        <p class="section-intro">Soluzioni complete per ogni esigenza, dalla finestra alla porta blindata, con materiali selezionati e installazione professionale.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="img/servizi/finestre.jpg" alt="Finestre in alluminio" onerror="this.parentElement.classList.add('img-ph')">
+            <div class="service-img-placeholder">
+              <svg viewBox="0 0 60 60" fill="none"><rect x="8" y="8" width="44" height="44" rx="2" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="8" x2="30" y2="52" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="30" x2="52" y2="30" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3>Finestre e Porte-finestre</h3>
+            <p>Infissi in alluminio a taglio termico, doppio e triplo vetro, alta efficienza energetica per ogni tipo di abitazione.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="img/servizi/porte.jpg" alt="Porte d'ingresso" onerror="this.parentElement.classList.add('img-ph')">
+            <div class="service-img-placeholder">
+              <svg viewBox="0 0 60 60" fill="none"><rect x="12" y="4" width="36" height="52" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="30" r="2.5" fill="currentColor"/></svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3>Porte d'ingresso</h3>
+            <p>Porte blindate e di sicurezza, eleganti e resistenti. Design moderno e classico su misura per ogni spazio.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="img/servizi/persiane.jpg" alt="Persiane e avvolgibili" onerror="this.parentElement.classList.add('img-ph')">
+            <div class="service-img-placeholder">
+              <svg viewBox="0 0 60 60" fill="none"><rect x="8" y="8" width="44" height="44" rx="2" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="20" x2="52" y2="20" stroke="currentColor" stroke-width="1.2"/><line x1="8" y1="30" x2="52" y2="30" stroke="currentColor" stroke-width="1.2"/><line x1="8" y1="40" x2="52" y2="40" stroke="currentColor" stroke-width="1.2"/></svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3>Persiane e Avvolgibili</h3>
+            <p>Sistemi oscuranti in alluminio, manuale e motorizzato. Protezione solare e sicurezza in un'unica soluzione.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="img/servizi/zanzariere.jpg" alt="Zanzariere" onerror="this.parentElement.classList.add('img-ph')">
+            <div class="service-img-placeholder">
+              <svg viewBox="0 0 60 60" fill="none"><rect x="8" y="8" width="44" height="44" rx="2" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="14" x2="52" y2="14" stroke="currentColor" stroke-width="0.8"/><line x1="8" y1="20" x2="52" y2="20" stroke="currentColor" stroke-width="0.8"/><line x1="8" y1="26" x2="52" y2="26" stroke="currentColor" stroke-width="0.8"/><line x1="8" y1="32" x2="52" y2="32" stroke="currentColor" stroke-width="0.8"/><line x1="8" y1="38" x2="52" y2="38" stroke="currentColor" stroke-width="0.8"/><line x1="8" y1="44" x2="52" y2="44" stroke="currentColor" stroke-width="0.8"/><line x1="14" y1="8" x2="14" y2="52" stroke="currentColor" stroke-width="0.8"/><line x1="20" y1="8" x2="20" y2="52" stroke="currentColor" stroke-width="0.8"/><line x1="26" y1="8" x2="26" y2="52" stroke="currentColor" stroke-width="0.8"/><line x1="32" y1="8" x2="32" y2="52" stroke="currentColor" stroke-width="0.8"/><line x1="38" y1="8" x2="38" y2="52" stroke="currentColor" stroke-width="0.8"/><line x1="44" y1="8" x2="44" y2="52" stroke="currentColor" stroke-width="0.8"/></svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3>Zanzariere</h3>
+            <p>Zanzariere fisse, scorrevoli e a rullo. Su misura per ogni tipo di finestra e porta, facili da installare e pulire.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="img/servizi/vetrate.jpg" alt="Vetrate e verande" onerror="this.parentElement.classList.add('img-ph')">
+            <div class="service-img-placeholder">
+              <svg viewBox="0 0 60 60" fill="none"><path d="M8 52 L30 8 L52 52 Z" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="8" y1="38" x2="52" y2="38" stroke="currentColor" stroke-width="1.2"/></svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3>Vetrate e Verande</h3>
+            <p>Chiusure di terrazzi e balconi con vetrate scorrevoli. Ampliate gli spazi vivibili tutto l'anno con stile.</p>
+          </div>
+        </div>
+
+        <div class="service-card service-card--cta">
+          <div class="cta-card-inner">
+            <p class="cta-card-label">Hai un progetto?</p>
+            <h3>Richiedi un preventivo gratuito</h3>
+            <p>Valutiamo insieme la soluzione più adatta alle tue esigenze. Sopralluogo e preventivo senza impegno.</p>
+            <a href="#contatti" class="btn btn-primary">Contattaci</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERIA -->
+  <section class="section galleria" id="galleria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">I nostri lavori</span>
+        <h2>Galleria realizzazioni</h2>
+        <p class="section-intro">Ogni progetto è unico. Esplora alcune delle nostre installazioni in ville e abitazioni private in Calabria.</p>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item" data-index="0">
+        <img src="img/galleria/lavoro1.jpg" alt="Realizzazione 1" onerror="this.parentElement.classList.add('img-ph')">
+        <div class="gallery-ph"><span>Villa privata<br>Stalettì (CZ)</span></div>
+        <div class="gallery-overlay"><span>Guarda</span></div>
+      </div>
+      <div class="gallery-item" data-index="1">
+        <img src="img/galleria/lavoro2.jpg" alt="Realizzazione 2" onerror="this.parentElement.classList.add('img-ph')">
+        <div class="gallery-ph"><span>Appartamento<br>Soverato (CZ)</span></div>
+        <div class="gallery-overlay"><span>Guarda</span></div>
+      </div>
+      <div class="gallery-item" data-index="2">
+        <img src="img/galleria/lavoro3.jpg" alt="Realizzazione 3" onerror="this.parentElement.classList.add('img-ph')">
+        <div class="gallery-ph"><span>Villa fronte mare<br>Copanello</span></div>
+        <div class="gallery-overlay"><span>Guarda</span></div>
+      </div>
+      <div class="gallery-item" data-index="3">
+        <img src="img/galleria/lavoro4.jpg" alt="Realizzazione 4" onerror="this.parentElement.classList.add('img-ph')">
+        <div class="gallery-ph"><span>Residenza privata<br>Catanzaro</span></div>
+        <div class="gallery-overlay"><span>Guarda</span></div>
+      </div>
+      <div class="gallery-item" data-index="4">
+        <img src="img/galleria/lavoro5.jpg" alt="Realizzazione 5" onerror="this.parentElement.classList.add('img-ph')">
+        <div class="gallery-ph"><span>Casa indipendente<br>Squillace (CZ)</span></div>
+        <div class="gallery-overlay"><span>Guarda</span></div>
+      </div>
+      <div class="gallery-item" data-index="5">
+        <img src="img/galleria/lavoro6.jpg" alt="Realizzazione 6" onerror="this.parentElement.classList.add('img-ph')">
+        <div class="gallery-ph"><span>Appartamento<br>Lido di Squillace</span></div>
+        <div class="gallery-overlay"><span>Guarda</span></div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lbClose">✕</button>
+      <button class="lb-prev" id="lbPrev">‹</button>
+      <button class="lb-next" id="lbNext">›</button>
+      <div class="lb-img-wrap">
+        <img src="" alt="" id="lbImg">
+        <p class="lb-caption" id="lbCaption"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATTI -->
+  <section class="section contatti" id="contatti">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contattaci</span>
+        <h2>Siamo a tua disposizione</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">✆</div>
+            <div>
+              <strong>Telefono</strong>
+              <a href="tel:0961918149">0961 918149</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉</div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:somersas@libero.it">somersas@libero.it</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">◉</div>
+            <div>
+              <strong>Indirizzo</strong>
+              <span>Via Provinciale per Copanello<br>88069 Stalettì (CZ)</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">◷</div>
+            <div>
+              <strong>Orari</strong>
+              <span>Lun–Ven: 8:00 – 18:00<br>Sab: 8:00 – 13:00</span>
+            </div>
+          </div>
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3090!2d16.5376!3d38.7655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDQ1JzU1LjgiTiAxNsKwMzInMTUuNCJF!5e0!3m2!1sit!2sit!4v1"
+              width="100%" height="200" style="border:0;border-radius:8px;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Nome e Cognome *</label>
+              <input type="text" id="nome" name="nome" required placeholder="Mario Rossi">
+            </div>
+            <div class="form-group">
+              <label for="telefono">Telefono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="333 1234567">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="mario@email.it">
+          </div>
+          <div class="form-group">
+            <label for="servizio">Tipo di intervento</label>
+            <select id="servizio" name="servizio">
+              <option value="">Seleziona un servizio</option>
+              <option>Finestre e Porte-finestre</option>
+              <option>Porte d'ingresso</option>
+              <option>Persiane e Avvolgibili</option>
+              <option>Zanzariere</option>
+              <option>Vetrate e Verande</option>
+              <option>Altro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="messaggio">Messaggio *</label>
+            <textarea id="messaggio" name="messaggio" required rows="5" placeholder="Descrivi il tuo progetto o richiedi un preventivo..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Invia richiesta</button>
+          <div class="form-success" id="formSuccess">
+            Grazie! Ti contatteremo al più presto.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.png" alt="SO.MER. Serramenti" class="footer-logo-img">
+          <p>Infissi e serramenti in alluminio.<br>Artigianato calabrese di qualità.</p>
+        </div>
+        <div class="footer-links">
+          <strong>Navigazione</strong>
+          <a href="#chi-siamo">Chi siamo</a>
+          <a href="#servizi">Servizi</a>
+          <a href="#galleria">Galleria</a>
+          <a href="#contatti">Contatti</a>
+        </div>
+        <div class="footer-contact">
+          <strong>Contatti</strong>
+          <a href="tel:0961918149">0961 918149</a>
+          <a href="mailto:somersas@libero.it">somersas@libero.it</a>
+          <span>Via Provinciale per Copanello<br>88069 Stalettì (CZ)</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 SO.MER. SAS di Gregorio e Stefano Mercurio &amp; C. — P.IVA 01327720791</span>
+      </div>
+    </div>
+  </footer>
+  <script>
+// === NAVBAR — menu mobile ===
+const navbar    = document.getElementById('navbar');
+const navToggle = document.getElementById('navToggle');
+const navLinks  = document.getElementById('navLinks');
+
+navToggle.addEventListener('click', function(e) {
+  e.stopPropagation();
+  var isOpen = navLinks.classList.toggle('open');
+  navToggle.classList.toggle('open', isOpen);
+});
+
+// Chiudi cliccando su un link
+navLinks.querySelectorAll('a').forEach(function(a) {
+  a.addEventListener('click', function() {
+    navLinks.classList.remove('open');
+    navToggle.classList.remove('open');
+  });
+});
+
+// Chiudi cliccando fuori
+document.addEventListener('click', function(e) {
+  if (navLinks.classList.contains('open') && !navbar.contains(e.target)) {
+    navLinks.classList.remove('open');
+    navToggle.classList.remove('open');
+  }
+});
+
+// Chiudi se la finestra supera il breakpoint
+window.addEventListener('resize', function() {
+  if (window.innerWidth > 768) {
+    navLinks.classList.remove('open');
+    navToggle.classList.remove('open');
+  }
+});
+
+// === REVEAL ON SCROLL ===
+var revealEls = document.querySelectorAll(
+  '.service-card, .gallery-item, .contact-item, .section-header, .section-text, .section-visual, .contact-form'
+);
+revealEls.forEach(function(el, i) {
+  el.classList.add('reveal');
+  el.style.transitionDelay = (i % 4) * 0.08 + 's';
+});
+
+var observer = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+revealEls.forEach(function(el) { observer.observe(el); });
+
+// === LIGHTBOX ===
+var galleryItems = document.querySelectorAll('.gallery-item');
+var lightbox  = document.getElementById('lightbox');
+var lbImg     = document.getElementById('lbImg');
+var lbCaption = document.getElementById('lbCaption');
+var lbClose   = document.getElementById('lbClose');
+var lbPrev    = document.getElementById('lbPrev');
+var lbNext    = document.getElementById('lbNext');
+
+var currentIndex = 0;
+var images = [];
+
+galleryItems.forEach(function(item, i) {
+  var img = item.querySelector('img');
+  var cap = item.querySelector('.gallery-ph span');
+  images.push({
+    src: img ? img.src : '',
+    alt: img ? img.alt : '',
+    caption: cap ? cap.textContent.replace(/\s+/g, ' ').trim() : ''
+  });
+  item.addEventListener('click', function() { openLightbox(i); });
+});
+
+function openLightbox(index) {
+  currentIndex = index;
+  updateLightbox();
+  lightbox.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  lightbox.classList.remove('active');
+  document.body.style.overflow = '';
+}
+function updateLightbox() {
+  var d = images[currentIndex];
+  lbImg.src = d.src;
+  lbImg.alt = d.alt;
+  lbCaption.textContent = d.caption;
+}
+
+lbClose.addEventListener('click', closeLightbox);
+lbPrev.addEventListener('click', function() {
+  currentIndex = (currentIndex - 1 + images.length) % images.length;
+  updateLightbox();
+});
+lbNext.addEventListener('click', function() {
+  currentIndex = (currentIndex + 1) % images.length;
+  updateLightbox();
+});
+lightbox.addEventListener('click', function(e) {
+  if (e.target === lightbox) closeLightbox();
+});
+document.addEventListener('keydown', function(e) {
+  if (!lightbox.classList.contains('active')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft')  { currentIndex = (currentIndex - 1 + images.length) % images.length; updateLightbox(); }
+  if (e.key === 'ArrowRight') { currentIndex = (currentIndex + 1) % images.length; updateLightbox(); }
+});
+
+// Swipe touch lightbox
+var touchStartX = 0;
+lightbox.addEventListener('touchstart', function(e) { touchStartX = e.touches[0].clientX; }, { passive: true });
+lightbox.addEventListener('touchend', function(e) {
+  var dx = e.changedTouches[0].clientX - touchStartX;
+  if (Math.abs(dx) < 40) return;
+  if (dx < 0) { currentIndex = (currentIndex + 1) % images.length; }
+  else        { currentIndex = (currentIndex - 1 + images.length) % images.length; }
+  updateLightbox();
+});
+
+// === FORM ===
+var form = document.getElementById('contactForm');
+var formSuccess = document.getElementById('formSuccess');
+if (form) {
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var btn = form.querySelector('.btn-primary');
+    btn.textContent = 'Invio in corso...';
+    btn.disabled = true;
+    setTimeout(function() {
+      form.reset();
+      btn.textContent = 'Invia richiesta';
+      btn.disabled = false;
+      formSuccess.classList.add('visible');
+      setTimeout(function() { formSuccess.classList.remove('visible'); }, 5000);
+    }, 1200);
+  });
+}
+
+  </script>
+</body>
+</html>
